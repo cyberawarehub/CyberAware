@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberAware helps beginners understand cybersecurity threats and stay safer online.">
+  <title>CyberAware | Learn. Identify. Protect.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-icon">盾</span> CyberAware</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#topics">Learn</a>
+      <a href="#products">Security tools</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#tips">Safety tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">CYBERSECURITY, MADE CLEAR</p>
+        <h1>Stay alert.<br><span>Stay secure.</span></h1>
+        <p class="hero-text">Understand cyber threats, learn practical ways to protect yourself, and build safer digital habits one step at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#topics">Explore topics</a>
+          <a class="button secondary" href="#quiz">Take the quiz</a>
+        </div>
+        <p class="hero-note">Simple explanations. Practical examples. Better security habits.</p>
+      </div>
+      <div class="hero-art" aria-label="Cybersecurity shield illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="shield"><span>✓</span></div>
+        <div class="floating-tag tag-top">THREAT AWARENESS</div>
+        <div class="floating-tag tag-bottom">YOUR DIGITAL SAFETY</div>
+      </div>
+    </section>
+
+    <section class="section" id="topics">
+      <div class="section-heading">
+        <p class="eyebrow">LEARN THE BASICS</p>
+        <h2>Know what you're up against</h2>
+        <p>Start with common threats and the habits that help reduce risk.</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card"><div class="topic-icon">✉</div><h3>Phishing</h3><p>Learn how fake emails, texts and websites trick people into sharing information or clicking harmful links.</p><a href="#phishing">Learn about phishing →</a></article>
+        <article class="topic-card"><div class="topic-icon">▣</div><h3>Ransomware</h3><p>Understand how attackers can lock or encrypt files and demand money to restore access.</p><a href="#ransomware">Learn about ransomware →</a></article>
+        <article class="topic-card"><div class="topic-icon">✉</div><h3>Email security</h3><p>Recognise suspicious attachments, impersonation attempts and unsafe email behaviour.</p><a href="#email-security">Learn about email security →</a></article>
+        <article class="topic-card"><div class="topic-icon">🔑</div><h3>Password safety</h3><p>Use unique passwords, a password manager and multi-factor authentication to protect accounts.</p><a href="#passwords">Learn about password safety →</a></article>
+      </div>
+    </section>
+
+    <section class="section detail-section" id="phishing">
+      <div class="detail-copy"><p class="eyebrow">THREAT 01</p><h2>Phishing</h2><p>Phishing is a type of social engineering attack where someone pretends to be a trusted person or organisation to persuade you to reveal information, open a malicious attachment or visit a fake website.</p><h3>Warning signs</h3><ul><li>An unexpected request for passwords or payment.</li><li>A sender address or website address that looks slightly wrong.</li><li>Pressure to act immediately.</li><li>Unexpected links or attachments.</li></ul><div class="example"><strong>Example:</strong> You receive a message claiming your bank account will be blocked unless you sign in through a link. Don't use the link. Open your bank's official app or type its known website address yourself.</div></div>
+      <div class="detail-visual phishing-visual"><span class="mail-shape">✉</span><span class="alert-bubble">!</span><p>Pause before you click.</p></div>
+    </section>
+
+    <section class="section detail-section reverse" id="ransomware">
+      <div class="detail-copy"><p class="eyebrow">THREAT 02</p><h2>Ransomware</h2><p>Ransomware is malicious software that can encrypt files or disrupt access to systems. Attackers may demand payment in exchange for a decryption key, but paying does not guarantee recovery.</p><h3>How to reduce risk</h3><ul><li>Keep operating systems and applications updated.</li><li>Maintain backups and test that they can be restored.</li><li>Be careful with unexpected attachments and downloads.</li><li>Use endpoint protection and restrict unnecessary access.</li></ul><div class="example"><strong>Remember:</strong> Keep at least one backup isolated from everyday devices and accounts so an attack is less likely to affect every copy.</div></div>
+      <div class="detail-visual ransomware-visual"><div class="file-stack"><span>FILE_01</span><span>FILE_02</span><span>FILE_03</span></div><div class="lock-shape">▣</div><p>Back up. Update. Protect.</p></div>
+    </section>
+
+    <section class="section detail-section" id="email-security">
+      <div class="detail-copy"><p class="eyebrow">PROTECT YOUR INBOX</p><h2>Email security</h2><p>Email security uses policies and technology to help protect email accounts and messages from threats such as spam, malware, phishing and impersonation.</p><h3>Good email habits</h3><ul><li>Check the full sender address, not just the display name.</li><li>Verify unusual payment or sensitive-data requests through another channel.</li><li>Don't enable macros or open unexpected attachments without checking.</li><li>Report suspicious messages using your organisation's process.</li></ul></div>
+      <div class="detail-visual email-visual"><div class="envelope">✉</div><div class="check-mark">✓</div><p>Think before you reply.</p></div>
+    </section>
+
+    <section class="section detail-section reverse" id="passwords">
+      <div class="detail-copy"><p class="eyebrow">PROTECT YOUR ACCOUNTS</p><h2>Password safety</h2><p>Passwords help verify who is signing in. If one password is reused and exposed, attackers may try it on other services.</p><h3>Safer password practices</h3><ul><li>Use a long, unique password for every account.</li><li>Use a reputable password manager to create and store passwords.</li><li>Turn on multi-factor authentication wherever possible.</li><li>Never share one-time codes or approve sign-in prompts you didn't initiate.</li></ul><div class="example"><strong>Important:</strong> A password checker should not require you to submit a real password to a website. This demo does not collect or transmit passwords.</div></div>
+      <div class="detail-visual password-visual"><div class="key-shape">⚿</div><p>Unique passwords. Extra verification.</p></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><p class="eyebrow">SECURITY TOOLBOX</p><h2>What do cybersecurity products do?</h2><p>Select a category to open a detailed learning page with examples, key terms and exam notes.</p></div>
+      <div class="product-grid">
+        <a class="product-card product-link" href="edr.html" target="_blank" rel="noopener"><span class="product-label">ENDPOINT SECURITY</span><h3>EDR <span class="open-arrow">↗</span></h3><p>Understand how endpoint tools detect, investigate and respond to suspicious activity on devices.</p><span class="learn-link">Explore EDR →</span></a>
+        <a class="product-card product-link" href="dlp.html" target="_blank" rel="noopener"><span class="product-label">DATA PROTECTION</span><h3>DLP <span class="open-arrow">↗</span></h3><p>Learn how organisations discover, monitor and help prevent unauthorised sharing of sensitive data.</p><span class="learn-link">Explore DLP →</span></a>
+        <a class="product-card product-link" href="mdm-uem.html" target="_blank" rel="noopener"><span class="product-label">DEVICE MANAGEMENT</span><h3>MDM / UEM <span class="open-arrow">↗</span></h3><p>See how businesses configure, manage and secure company devices from a central console.</p><span class="learn-link">Explore MDM / UEM →</span></a>
+        <a class="product-card product-link" href="iam.html" target="_blank" rel="noopener"><span class="product-label">IDENTITY SECURITY</span><h3>IAM <span class="open-arrow">↗</span></h3><p>Understand identities, authentication, authorisation and access lifecycle management.</p><span class="learn-link">Explore IAM →</span></a>
+        <a class="product-card product-link" href="email-security.html" target="_blank" rel="noopener"><span class="product-label">MESSAGING SECURITY</span><h3>Email security <span class="open-arrow">↗</span></h3><p>Learn how email protection helps detect spam, malware, phishing and impersonation.</p><span class="learn-link">Explore email security →</span></a>
+        <a class="product-card product-link" href="mfa.html" target="_blank" rel="noopener"><span class="product-label">ACCESS PROTECTION</span><h3>MFA <span class="open-arrow">↗</span></h3><p>Learn how extra verification factors reduce the risk of account compromise.</p><span class="learn-link">Explore MFA →</span></a>
+      </div>
+      <div class="download-study"><div><strong>Prefer studying offline?</strong><p>Download the Cybersecurity Products Study Guide covering all six categories.</p></div><a class="button primary" href="Cybersecurity-Products-Study-Guide.pdf" download>Download study PDF ↓</a></div>
+      <p class="disclaimer">These are general descriptions. Exact capabilities depend on the product, configuration and deployment.</p>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="quiz-panel">
+        <div><p class="eyebrow">CHECK YOUR KNOWLEDGE</p><h2>Quick security quiz</h2><p id="questionCount">Question 1 of 5</p><h3 id="questionText">You receive an unexpected email asking you to sign in through a link to avoid account closure. What should you do?</h3></div>
+        <div id="answers" class="answers">
+          <button class="answer" data-answer="0">Click the link quickly</button>
+          <button class="answer" data-answer="1">Open the official app or website separately</button>
+          <button class="answer" data-answer="2">Reply with your password</button>
+        </div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <button id="nextQuestion" class="button primary" hidden>Next question</button>
+        <p id="score" class="score" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section tips-section" id="tips">
+      <div class="section-heading"><p class="eyebrow">SMALL HABITS, BIG IMPACT</p><h2>Five everyday security tips</h2></div>
+      <div class="tips-list"><p><span>01</span> Update your devices and applications.</p><p><span>02</span> Use unique passwords and multi-factor authentication.</p><p><span>03</span> Verify unexpected requests before acting.</p><p><span>04</span> Back up important files and test recovery.</p><p><span>05</span> Report suspicious activity promptly.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">CyberAware</a><p>Learn. Identify. Protect.</p><p class="footer-small">An educational project. Content is general awareness guidance, not a substitute for your organisation's security policies.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
