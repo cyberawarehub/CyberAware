@@ -40,18 +40,40 @@
       </div>
     </section>
 
-    <section class="section" id="topics">
+    <section class="section learn-hub" id="topics">
       <div class="section-heading">
-        <p class="eyebrow">LEARN THE BASICS</p>
-        <h2>Know what you're up against</h2>
-        <p>Start with common threats and the habits that help reduce risk.</p>
+        <p class="eyebrow">YOUR CYBERAWARE LEARNING HUB</p>
+        <h2>Build your cybersecurity knowledge</h2>
+        <p>Choose a topic, learn the basics, and explore practical ways to protect people, devices and information.</p>
       </div>
-      <div class="topic-grid">
-        <article class="topic-card"><div class="topic-icon">✉</div><h3>Phishing</h3><p>Learn how fake emails, texts and websites trick people into sharing information or clicking harmful links.</p><a href="#phishing">Learn about phishing →</a></article>
-        <article class="topic-card"><div class="topic-icon">▣</div><h3>Ransomware</h3><p>Understand how attackers can lock or encrypt files and demand money to restore access.</p><a href="#ransomware">Learn about ransomware →</a></article>
-        <article class="topic-card"><div class="topic-icon">✉</div><h3>Email security</h3><p>Recognise suspicious attachments, impersonation attempts and unsafe email behaviour.</p><a href="#email-security">Learn about email security →</a></article>
-        <article class="topic-card"><div class="topic-icon">🔑</div><h3>Password safety</h3><p>Use unique passwords, a password manager and multi-factor authentication to protect accounts.</p><a href="#passwords">Learn about password safety →</a></article>
+      <div class="learning-path">
+        <div class="path-copy"><span class="path-kicker">NEW TO CYBERSECURITY?</span><h3>Follow a simple learning path</h3><p>Start with common attacks, learn how accounts and devices are protected, then explore the security tools organisations use.</p></div>
+        <ol class="path-steps"><li><span>01</span> Understand threats</li><li><span>02</span> Protect accounts</li><li><span>03</span> Secure devices and data</li></ol>
       </div>
+      <div class="learn-controls">
+        <label class="topic-search-label" for="topicSearch">Find a topic</label>
+        <input id="topicSearch" class="topic-search" type="search" placeholder="Try phishing, passwords, DLP..." autocomplete="off">
+        <div class="topic-filters" role="group" aria-label="Filter learning topics">
+          <button class="topic-filter active" type="button" data-filter="all" aria-pressed="true">All topics</button>
+          <button class="topic-filter" type="button" data-filter="threats" aria-pressed="false">Threats</button>
+          <button class="topic-filter" type="button" data-filter="protection" aria-pressed="false">Protection</button>
+          <button class="topic-filter" type="button" data-filter="business" aria-pressed="false">Business security</button>
+        </div>
+        <p class="topic-results" id="topicResults" aria-live="polite">Showing 10 learning topics</p>
+      </div>
+      <div class="topic-grid learning-grid" id="learningGrid">
+        <article class="topic-card learning-card" data-category="threats" data-search="phishing social engineering fake email text website credential scam"><div class="topic-icon">✉</div><span class="topic-level">THREAT AWARENESS</span><h3>Phishing</h3><p>Spot fake messages and websites designed to steal information or trick you into taking unsafe actions.</p><a href="#phishing">Start learning <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="threats" data-search="ransomware malware encryption files extortion backup"><div class="topic-icon">▣</div><span class="topic-level">THREAT AWARENESS</span><h3>Ransomware</h3><p>Understand how malicious software can block access to files and why reliable backups matter.</p><a href="#ransomware">Start learning <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="protection" data-search="email security spam malware attachments impersonation phishing inbox"><div class="topic-icon">＠</div><span class="topic-level">ACCOUNT PROTECTION</span><h3>Email security</h3><p>Learn how email protection and safe habits help reduce phishing, malware and impersonation risks.</p><a href="#email-security">Start learning <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="protection" data-search="password safety password manager unique credentials authentication"><div class="topic-icon">⚿</div><span class="topic-level">ACCOUNT PROTECTION</span><h3>Password safety</h3><p>Create safer sign-in habits with unique passwords, password managers and extra verification.</p><a href="#passwords">Start learning <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="protection" data-search="mfa multi factor authentication security key otp passkey verification"><div class="topic-icon">✓</div><span class="topic-level">ACCOUNT PROTECTION</span><h3>Multi-factor authentication</h3><p>See how an additional verification factor can make stolen passwords less useful to attackers.</p><a href="mfa.html">Explore MFA <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="business" data-search="iam identity access management authentication authorization least privilege"><div class="topic-icon">◎</div><span class="topic-level">IDENTITY SECURITY</span><h3>Identity and access management</h3><p>Understand how organisations manage user identities and decide who can access which resources.</p><a href="iam.html">Explore IAM <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="business" data-search="dlp data loss prevention sensitive information data leakage monitoring"><div class="topic-icon">◈</div><span class="topic-level">DATA PROTECTION</span><h3>Data loss prevention</h3><p>Learn how organisations identify sensitive information and help prevent unauthorised sharing.</p><a href="dlp.html">Explore DLP <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="business" data-search="edr endpoint detection response laptop desktop threat investigation"><div class="topic-icon">⌘</div><span class="topic-level">ENDPOINT SECURITY</span><h3>Endpoint detection and response</h3><p>Explore how endpoint tools detect suspicious activity, support investigations and respond to threats.</p><a href="edr.html">Explore EDR <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="business" data-search="mdm uem mobile unified endpoint management devices policies enrollment"><div class="topic-icon">▤</div><span class="topic-level">DEVICE MANAGEMENT</span><h3>MDM and UEM</h3><p>Understand how IT teams enrol, configure and manage company devices from a central console.</p><a href="mdm-uem.html">Explore MDM / UEM <span aria-hidden="true">→</span></a></article>
+        <article class="topic-card learning-card" data-category="business" data-search="email protection gateway domain spoofing spf dkim dmarc"><div class="topic-icon">◇</div><span class="topic-level">MESSAGING SECURITY</span><h3>Email protection systems</h3><p>Learn the role of email security gateways and domain-authentication controls such as SPF, DKIM and DMARC.</p><a href="email-security.html">Explore email protection <span aria-hidden="true">→</span></a></article>
+      </div>
+      <p class="no-topics" id="noTopics" hidden>No matching topics. Try a different search term or choose “All topics”.</p>
     </section>
 
     <section class="section detail-section" id="phishing">

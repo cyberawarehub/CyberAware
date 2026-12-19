@@ -9,6 +9,39 @@ mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () 
   menuToggle.setAttribute('aria-expanded', 'false');
 }));
 
+// Search and filter the learning hub cards.
+const topicSearch = document.getElementById('topicSearch');
+const topicCards = [...document.querySelectorAll('.learning-card')];
+const topicFilters = [...document.querySelectorAll('.topic-filter')];
+const topicResults = document.getElementById('topicResults');
+const noTopics = document.getElementById('noTopics');
+let activeTopicFilter = 'all';
+function filterLearningTopics(){
+  const query = (topicSearch?.value || '').trim().toLowerCase();
+  let visible = 0;
+  topicCards.forEach(card => {
+    const categoryMatch = activeTopicFilter === 'all' || card.dataset.category === activeTopicFilter;
+    const searchable = `${card.dataset.search || ''} ${card.textContent}`.toLowerCase();
+    const searchMatch = !query || searchable.includes(query);
+    const show = categoryMatch && searchMatch;
+    card.hidden = !show;
+    if(show) visible++;
+  });
+  if(topicResults) topicResults.textContent = `Showing ${visible} of ${topicCards.length} learning topics`;
+  if(noTopics) noTopics.hidden = visible !== 0;
+}
+topicSearch?.addEventListener('input', filterLearningTopics);
+topicFilters.forEach(button => button.addEventListener('click', () => {
+  activeTopicFilter = button.dataset.filter;
+  topicFilters.forEach(item => {
+    const selected = item === button;
+    item.classList.toggle('active', selected);
+    item.setAttribute('aria-pressed', String(selected));
+  });
+  filterLearningTopics();
+}));
+filterLearningTopics();
+
 const questions = [
   {q:'You receive an unexpected email asking you to sign in through a link to avoid account closure. What should you do?',a:['Click the link quickly','Open the official app or website separately','Reply with your password'],correct:1,why:'Correct. Avoid the email link and access the service through its known official app or website.'},
   {q:'What is ransomware designed to do?',a:['Improve computer performance','Encrypt or block access to data and demand payment','Create stronger passwords'],correct:1,why:'Correct. Ransomware can encrypt files or disrupt access and may demand payment.'},
